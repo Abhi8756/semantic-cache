@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+pydantic
+tqdm
